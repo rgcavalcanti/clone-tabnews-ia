@@ -1,0 +1,72 @@
+.main {
+  align-items: center;
+  background: linear-gradient(160deg, #0f172a 0%, #1e293b 55%, #334155 100%);
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  /* Evita o salto de layout no mobile quando a barra de endereço aparece. */
+  min-height: 100svh;
+  padding: 24px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 20px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+  max-width: 640px;
+  padding: 48px 40px;
+  text-align: center;
+  width: 100%;
+}
+
+.badge {
+  background: #fef3c7;
+  border-radius: 999px;
+  color: #92400e;
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 6px 14px;
+  text-transform: uppercase;
+}
+
+.title {
+  color: #0f172a;
+  font-size: clamp(2rem, 6vw, 2.75rem);
+  margin: 20px 0 16px;
+}
+
+.description {
+  color: #334155;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin: 0 0 28px;
+}
+
+.counter {
+  color: #0f172a;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin: 0 0 32px;
+}
+
+.counter strong {
+  color: #ea580c;
+  font-size: 1.5rem;
+}
+
+.link {
+  background: #ea580c;
+  border-radius: 10px;
+  color: #fff;
+  display: inline-block;
+  font-weight: 700;
+  padding: 14px 24px;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.link:hover {
+  background: #c2410c;
+}
