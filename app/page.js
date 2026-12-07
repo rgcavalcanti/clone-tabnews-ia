@@ -38,8 +38,8 @@ export default async function Home() {
     <main className={styles.main}>
       <ConfettiOnLoad />
       <section className={styles.card}>
-        <span className={styles.badge}>Em construção</span>
-        <h1 className={styles.title}>Em Construção</h1>
+        <span className={styles.badge}>Em manutenção</span>
+        <h1 className={styles.title}>Voltamos em breve</h1>
         <p className={styles.description}>
           Estamos neste exato momento reconstruindo o TabNews, um lugar na
           internet para quem trabalha com tecnologia e precisa consumir
