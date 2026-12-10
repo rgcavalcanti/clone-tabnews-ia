@@ -52,6 +52,22 @@ jobs:
   tests:
     name: Tests
     runs-on: ubuntu-latest
+    # Os testes são E2E e usam o banco de verdade; credenciais iguais às do
+    # .env.development.
+    services:
+      postgres:
+        image: postgres:19.0
+        env:
+          POSTGRES_USER: local_user
+          POSTGRES_PASSWORD: local_password
+          POSTGRES_DB: local_db
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U local_user -d local_db"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
     steps:
       - name: Checkout
         uses: actions/checkout@v7

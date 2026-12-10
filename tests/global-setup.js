@@ -1,3 +1,4 @@
+import "./env.js";
 import { spawn, spawnSync } from "node:child_process";
 import { once } from "node:events";
 import { dirname, join } from "node:path";
